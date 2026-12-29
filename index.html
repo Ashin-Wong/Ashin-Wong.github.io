@@ -98,6 +98,11 @@
   .btn[disabled]{opacity:.6;cursor:not-allowed;background:#f7f8fa;color:#9aa1ab}
   .btn[disabled]:hover{background:#f7f8fa}
   .btn.primary[disabled]{background:#eceef2;border-color:#e7e9ee;color:#9aa1ab}
+  .tip{
+    margin-top:16px;background:#fff;border:1px dashed #dbe0e8;border-radius:12px;
+    padding:12px 14px;font-size:13px;color:#5b6472;text-align:center;line-height:1.6;
+  }
+  .tip b{color:#b4232c;font-weight:600}
   footer{margin-top:30px;color:#9aa1ab;font-size:12.5px;line-height:1.7}
   footer p{margin:0 0 4px}
   .err{color:#b4232c;font-size:14px}
@@ -131,6 +136,8 @@
   <section class="cards" id="cards">
     <p class="sub">正在加载…</p>
   </section>
+
+  <div class="tip">链接若失效，直接<b>联系博主</b>补发；本页也会同步更新。</div>
 
   <footer>
     <p id="updated">最后更新：—</p>
@@ -272,7 +279,7 @@
       var t = document.getElementById('noticeText');
       var b = el('b', '', names + ' 已失效');
       t.appendChild(b);
-      t.appendChild(document.createTextNode('，请不要用那条。请换用下面标着「正常」的网盘，或稍后刷新重试。'));
+      t.appendChild(document.createTextNode('，请不要用那条；可换用标着「正常」的网盘，或联系博主补发。'));
       notice.classList.add('show');
     } else {
       notice.classList.remove('show');
