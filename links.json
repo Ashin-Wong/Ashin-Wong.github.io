@@ -1,26 +1,17 @@
 {
   "title": "NX2apple 附件包",
-  "subtitle": "两个网盘内容一致，任选一个下载",
-  "updatedAt": "2026-12-28 17:25",
-  "checkedAt": "2026-12-28 17:26",
+  "subtitle": "附件包下载，提取码见下方",
+  "updatedAt": "2026-12-31 11:20",
+  "checkedAt": "2026-12-31 11:20",
   "links": [
     {
       "name": "百度网盘",
       "tag": "推荐",
-      "url": "https://pan.baidu.com/s/1XbNUQKvfuwRhilNoZTwkvA?pwd=gs9s",
-      "pwd": "gs9s",
+      "url": "https://pan.baidu.com/s/1V956XjIXIfDruZn_cbp2Xg?pwd=b1vd",
+      "pwd": "b1vd",
       "accent": "#2b6cf6",
       "status": "ok",
       "statusText": "正常（存在，需提取码）"
-    },
-    {
-      "name": "夸克网盘",
-      "tag": "备用",
-      "url": "https://pan.quark.cn/s/79475abd6a30?pwd=By2w",
-      "pwd": "By2w",
-      "accent": "#ff6a1f",
-      "status": "ok",
-      "statusText": "正常（可访问）"
     }
   ]
 }
